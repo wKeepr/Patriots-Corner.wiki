@@ -3,6 +3,7 @@ Welcome to Patriot Showcase!
 Learn the power of a government's laws to bring accountability: [National Center for Constitutional Studies](http://nccs.net) And then [Watch some sample videos of the seminar](https://nccs.net/pages/proclaim-liberty-throughout-all-the-land)
 1. Greatest pursuit: **Learn what changed 5000 years of world history!**
 2. Understand the problems of Governments that were by generation _reproductive frustration_ for the founding fathers.
+
 ![Monument](https://github.com/wKeepr/hello-world/blob/master/Mon-Forefathers.JPG)
 3. They had a strong faith in the Geneva Translation of Scripture.
 4. They knew they had a supernatural opportunity to change history _but were fearful of that kind of experiment._
