@@ -14,7 +14,6 @@ Some photos uploaded here:
 ![4th of July](https://github.com/wKeepr/hello-world/blob/master/4thJuly.gif)	
 ![Tree shadow](https://github.com/wKeepr/hello-world/blob/master/CGS31864.jpg)	
 ![Monument](https://github.com/wKeepr/hello-world/blob/master/Mon-Forefathers.JPG)
-![Monument from perimeter](https://github.com/wKeepr/hello-world/blob/master/Monument-From-Perimiter_026.jpg)	
 ![Candle-gif](https://github.com/wKeepr/hello-world/blob/master/candle.gif)	
 ![Eagle-gif](https://github.com/wKeepr/hello-world/blob/master/eagle-patriot.gif)
 ![Waterfall-gif](https://github.com/wKeepr/hello-world/blob/master/giphywaterfall.gif)	
