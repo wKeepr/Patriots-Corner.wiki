@@ -20,4 +20,4 @@ Some photos uploaded here:
 ![Waterfall-gif](https://github.com/wKeepr/hello-world/blob/master/giphywaterfall.gif)	
 ![In God Do We Trust](https://github.com/wKeepr/hello-world/blob/master/ingodwt.bmp)	
 ![Reagan quote very famous](https://github.com/wKeepr/hello-world/blob/master/quote-ron-reagan_nation-gone-under.jpg)
-Please change the way you pray for the Founder's America Vision. [Praying for urgent needs of America!](https://aprayernotebook.net/pray/urgent.html)
+Please change the way you pray for the Founder's America Vision. [Praying for urgent needs of America!](https://aprayernotebook.net/pray/America/p4ap.htm)
