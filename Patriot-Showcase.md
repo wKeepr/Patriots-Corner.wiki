@@ -1,17 +1,21 @@
 Welcome to Patriot Showcase!
 ***
-* 2000 Introduces The full blown power of PLanneDEMONIC Last Days Prophecies.
-* Glenn Beck 2 hour expose of the VIRUS: [The Virus started in NC, then moved to Wuhan, CN]
-(https://www.youtube.com/watch?app=desktop&v=91Ib5NjSZ-o#menu)
-* The Virus and Untested Gain of Function is an engineered biological patented weapon and treatment unlike any other introduced.
-* The voting systems worldwide now are fully compromised, culminating in the reelection of Donald Trump www.fix2020first.com. It is important to note that the 2016 election of DJT was granted after the concerted efforts of Christians rallying states all with Franklin Graham's capitol rallies in the states that year, in spite of criticisms of the president's personality and leadership style.
+* 2000 Introduced the full blown power of PLanneDEMONIC -- adding to numerous "Last Days" Prophecies.
+* Glenn Beck has created a 2 hour expos`e of the VIRUS: [It started in NC, then was moved to Wuhan, CN where it was released 12/31/2019.]
+See (https://www.youtube.com/watch?app=desktop&v=91Ib5NjSZ-o#menu). When this link breaks, a copy has been made because censorship has destroyed free speech in America through this attack on our globe. That information is available on our github weblink if you send your a request via an email shown there. ![Glenn Beck's video clip #1](https://github.com/wKeepr/Patriots-Corner/blob/master/VaxArmsRace-switz-you.JPG)
+* The Virus and Untested Gain of Function is an engineered biological patented weapon and it's rapid development of a treatment unlike any other introduced.
+* The voting systems worldwide now are fully compromised, culminating in the stolen failed reelection of Donald Trump. Documented data is at  www.fix2020first.com. 
+Get instructions for local usability here...[For CT, e.g. Read this...](https://github.com/wKeepr/Patriots-Corner/blob/master/IntroductoryTextInfo.txt)
+**It is important to note that the "2016" election of DJT was granted IN ANSWERED PRAYERS after the concerted efforts of Christians rallying states all with Franklin Graham's capitol rallies in the states that year, in spite of criticisms forthcoming of the president's personality, acts, and leadership style.** _So when you read such passages as Luke 11 and Ps 2 "We WILL NOT have this man rule over us", it just might be the same thing as opposition to God, maybe?!!!_
+![It was not Trump supporters CREATING violence on 1/6/21!](https://github.com/wKeepr/Patriots-Corner/blob/master/antifa-1st-entered_Jan6-Capitol.JPG)
 * Socialization of world nations is begun after the model of Communist nations, and tyrannical oppression is commonplace worldwide in its own end stages.
 
 ***
-The Bible foretells such things these events have created! Combine your knowledge of these events and the founders desires for this nation understanding the biblical surveillance God has over all nations. Repent and believe the Gospel for live everlasting and live the life of a loyal citizen of your national Christian homeland while on this planet! [How to Believe with Assurance You Have](https://aprayernotebook.net/believing)
+
+The Bible foretells such things these events have created! Combine your knowledge of these events and the Founders desires for this nation to gain an understanding of the biblical surveillance God has over all nations. Repent and believe the Gospel for life everlasting and live the life of a loyal citizen of your national Christian homeland while you still can in the USA, and under the favor and protection of God if you are elsewhere on this planet! See [How to Believe with an Assurance You CAN Have](https://aprayernotebook.net/believing)
 
 ***
-
+from 2016:
 * Learn the power of a government's laws to bring accountability: [National Center for Constitutional Studies](http://nccs.net) And then [Watch some sample videos of the seminar](https://nccs.net/pages/proclaim-liberty-throughout-all-the-land)
 1. Greatest pursuit: **Learn what changed 5000 years of world history!**
 2. Understand the problems of Governments that were by generation _reproductive frustration_ for the founding fathers.
